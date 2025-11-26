@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minh Thư Sport Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box; 
+            font-family: Arial, sans-serif; 
+        }
+
+        body {
+            background-color: #f9f9f9;
+        }
+
+        a { text-decoration: none; color: black; }
+        ul { list-style: none; }
+
+        header {
+            background-color: white;
+            padding: 20px 50px;
+            border-bottom: 1px solid #ddd; 
+            
+            display: flex;
+            justify-content: space-between; 
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            color: green;
+        }
+       .logo span { color: green; }
+
+        .menu {
+            display: flex; 
+            gap: 30px;     
+        }
+
+        .menu a {
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .banner img {
+            width: 100%;
+            height: 450px;
+            display: block;
+        }
+
+        .container {
+            width: 1100px;  
+            margin: 0 auto; 
+            padding: 30px 0;
+        }
+
+        h2.tieu-de {
+            text-align: center;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+
+        .ds-san-pham {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;      
+        }
+
+        .san-pham {
+            background-color: white;
+            border: 1px solid #eee; 
+            width: 23%;            
+            padding-bottom: 15px;
+            text-align: center;     
+        }
+
+        .san-pham img {
+            width: 100%;   
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .ten-sp {
+            margin: 10px 0;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .gia {
+            color: green;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .nut-mua {
+            background-color: green;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: green;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo"> Minh Thư <span> Sport Store</span></div>
+        
+        <ul class="menu">
+            <li><a href="#">Giày thể thao Nam</a></li>
+            <li><a href="#">Giày thể thao Nữ</a></li>
+        </ul>
+
+        <div class="icon">
+            <i class="fas fa-shopping-cart"></i> 
+        </div>
+    </header>
+
+   
+    <div class="banner container"> <img src="https://png.pngtree.com/thumb_back/fh260/background/20240622/pngtree-running-and-sports-shoes-image_15805712.jpg" alt="Banner">
+    </div>
+
+    <div class="container">
+        <h2 class="tieu-de">Sản phẩm mới</h2>
+
+        <div class="ds-san-pham">
+            <div class="san-pham">
+                <img src="https://cdn.vuahanghieu.com/unsafe/0x900/left/top/smart/filters:quality(90)/https://admin.vuahanghieu.com/upload/product/2023/12/giay-the-thao-nu-adidas-tennis-run-falcon-3-cordones-hp5841-mau-tra-ng-do-size-36-65727b0d23b72-08122023091021.jpg" alt="Giày 1">
+                <p class="ten-sp">Giày Thể thao đỏ</p>
+                <span class="gia">250.000đ</span>
+                <button class="nut-mua">MUA NGAY</button>
+            </div>
+
+            <div class="san-pham">
+                <img src="https://cdn.vuahanghieu.com/unsafe/0x500/left/top/smart/filters:quality(90)/https://admin.vuahanghieu.com/upload/product/2024/10/giay-bong-ro-nam-nike-gt-cut-3-ep-basketball-shoes-dv2918-700-mau-xanh-la-size-38-5-671f46553d4bc-28102024150749.jpg" alt="Giày 2">
+                <p class="ten-sp">Giày Xa lánh</p>
+                <span class="gia">300.000đ</span>
+                <button class="nut-mua">MUA NGAY</button>
+            </div>
+
+            <div class="san-pham">
+                <img src="https://salt.tikicdn.com/cache/w300/ts/product/e8/76/70/41abe624cc66ac9d265674d14e02ed37.jpg" alt="Giày 3">
+                <p class="ten-sp">Giày Gọn gàng</p>
+                <span class="gia">190.000đ</span>
+                <button class="nut-mua">MUA NGAY</button>
+            </div>
+
+             <div class="san-pham">
+                <img src="https://pos.nvncdn.com/3c8244-211061/ps/20250908_jRiimyXd2t.jpeg?v=1757304344" alt="Giày 3">
+                <p class="ten-sp">Giày Kiên cường</p>
+                <span class="gia">990.000đ</span>
+                <button class="nut-mua">ĐỪNG MUA</button>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>No Copyright.</p>
+    </footer>
+
+</body>
+</html>
